@@ -1,13 +1,14 @@
 # Homework Problem 1
 # Ask the user for two numbers.
 # Print their quotient and remainder on separate lines.
-
-
-
+a = int(input("48: "))
+b = int(input("14: "))
+print("3:", a // b)
+print("6:" , a % b)
 # Homework Problem 2
 # Ask the user for their favorite animal and favorite color.
 # Print a sentence combining them like: "A blue tiger would be awesome!"
-
+animal = input("")
 
 
 # Homework Problem 3
